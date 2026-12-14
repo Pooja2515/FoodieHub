@@ -69,28 +69,4 @@ The project is developed using HTML, CSS and Vanilla JavaScript.
 - **CSS3** – Styling, layouts and responsive design.
 - **JavaScript (ES6+)** – Application functionality and interactivity.
 
-## 💡 Concepts Practiced
-
-- HTML semantic elements.
-- CSS Flexbox and Grid.
-- CSS Media Queries.
-- JavaScript DOM Manipulation.
-- JavaScript Event Listeners.
-- Functions and Arrays.
-- Array Methods: `map()`, `filter()`, `find()` and `sort()`.
-- LocalStorage.
-- JSON Data Handling.
-- Form Validation.
-- Dynamic HTML Rendering.
-
-## 📌 Future Enhancements
-
-- Backend integration using FastAPI.
-- MySQL database integration.
-- User authentication.
-- Real payment gateway integration.
-- Restaurant order management.
-- Live order tracking.
-
-
 **FoodieHub – Discover, Order & Enjoy Delicious Food! 🍕**
