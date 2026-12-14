@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | FoodieHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                Foodie<span>Hub.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="restaurants.html" class="active">Restaurants</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="wishlist.html" class="icon-btn">♡ Wishlist</a>
+                <a href="cart.html" class="cart-btn">
+                    🛒 Cart <span id="cart-count">0</span>
+                </a>
+                <a href="profile.html" class="login-btn">Profile</a>
+            </div>
+        </nav>
+    </header>
+    <section class="restaurant-banner">
+        <h1>Discover Restaurants</h1>
+        <p>Explore amazing restaurants and enjoy delicious food.</p>
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> / Restaurants
+        </div>
+    </section>
+    <section class="restaurant-page">
+        <div class="restaurant-heading">
+            <div>
+                <h2>Popular Restaurants</h2>
+                <p>Find your favourite restaurant.</p>
+            </div>
+            <span id="restaurant-count"></span>
+        </div>
+        <div class="restaurant-filters">
+            <input
+                type="text"
+                id="restaurant-search"
+                placeholder="Search restaurants...">
+            <select id="cuisine-filter">
+                <option value="all">All Cuisines</option>
+                <option value="Indian">Indian</option>
+                <option value="Italian">Italian</option>
+                <option value="Fast Food">Fast Food</option>
+                <option value="Chinese">Chinese</option>
+            </select>
+            <select id="rating-filter">
+                <option value="0">All Ratings</option>
+                <option value="4">4+ Rating</option>
+                <option value="4.5">4.5+ Rating</option>
+            </select>
+        </div>
+        <div class="restaurant-grid" id="restaurant-container">
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="../index.html" class="logo">
+                    Foodie<span>Hub.</span>
+                </a>
+                <p>
+                    Discover restaurants and enjoy delicious food
+                    delivered to your doorstep.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="../index.html">Home</a>
+                <a href="restaurants.html">Restaurants</a>
+                <a href="menu.html">Menu</a>
+                <a href="orders.html">Orders</a>
+            </div>
+            <div class="footer-links">
+                <h3>Customer Support</h3>
+                <a href="profile.html">Profile</a>
+                <a href="cart.html">Cart</a>
+                <a href="wishlist.html">Wishlist</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FoodieHub. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../js/restaurants.js"></script>
+</body>
+</html>

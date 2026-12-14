@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub | Online Food Ordering</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Foodie<span>Hub.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/restaurants.html">Restaurants</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#popular-foods">Popular Foods</a></li>
+                <li><a href="pages/wishlist.html">Wishlist ❤️</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="pages/wishlist.html" class="icon-btn">
+                    ♡ Wishlist
+                </a>
+                <a href="pages/cart.html" class="cart-btn">
+                    🛒 Cart <span id="cart-count">0</span>
+                </a>
+                <a href="pages/profile.html" class="login-btn">
+                    Profile
+                </a>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-label">
+                🍽️ Delicious Food, Happy Moments
+            </span>
+            <h1>
+                Your Favourite Food,
+                <span>Delivered Fresh.</span>
+            </h1>
+            <p>
+                Explore delicious meals from your favourite restaurants.
+                Order your favourite dishes and enjoy amazing food
+                delivered right to your doorstep.
+            </p>
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search pizza, burger, biryani...">
+                <button id="search-btn">
+                    Search
+                </button>
+            </div>
+            <a href="#popular-foods" class="explore-btn">
+                Explore Foods →
+            </a>
+            <div class="hero-stats">
+                <div>
+                    <h3>500+</h3>
+                    <p>Food Items</p>
+                </div>
+                <div>
+                    <h3>100+</h3>
+                    <p>Restaurants</p>
+                </div>
+                <div>
+                    <h3>4.8 ★</h3>
+                    <p>Customer Rating</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=800"
+                alt="Delicious food platter">
+            <div class="delivery-card">
+                🚀 Fast Delivery
+                <small>Fresh food at your doorstep</small>
+            </div>
+        </div>
+    </section>
+    <section class="categories section" id="categories">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">OUR MENU</span>
+                <h2>Explore Categories</h2>
+                <p>Choose your favourite food category.</p>
+            </div>
+        </div>
+        <div class="category-container">
+            <div class="category-card" data-category="Pizza">
+                <div class="category-image">🍕</div>
+                <h3>Pizza</h3>
+                 <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Burger">
+                <div class="category-image">🍔</div>
+                <h3>Burgers</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Biryani">
+                <div class="category-image">🍛</div>
+                <h3>Biryani</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Noodles">
+                <div class="category-image">🍜</div>
+                <h3>Noodles</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Snacks">
+                <div class="category-image">🍟</div>
+                <h3>Snacks</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Desserts">
+                <div class="category-image">🍰</div>
+                <h3>Desserts</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+            <div class="category-card" data-category="Drinks">
+                <div class="category-image">🥤</div>
+                <h3>Drinks</h3>
+                <p><span class="category-count">0</span> Items</p>
+            </div>
+        </div>
+    </section>
+    <section class="popular-foods section" id="popular-foods">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">CUSTOMER FAVOURITES</span>
+                <h2>Popular Foods</h2>
+                <p>Discover our most loved and delicious dishes.</p>
+            </div>
+            <a href="pages/menu.html" class="view-all">
+                View All →
+            </a>
+        </div>
+        <div class="food-container" id="food-container">
+        </div>
+    </section>
+    <section class="offer-section">
+        <div class="offer-content">
+            <span>LIMITED TIME OFFER</span>
+            <h2>
+                Get 30% OFF on Your First Order!
+            </h2>
+            <p>
+                Enjoy delicious food at amazing prices.
+                Order now and make your meal special.
+            </p>
+            <a href="pages/menu.html">
+                Order Now →
+            </a>
+        </div>
+        <div class="offer-emoji">
+            🍕
+        </div>
+    </section>
+    <section class="restaurants section" id="restaurants">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">BEST PLACES TO EAT</span>
+                <h2>Popular Restaurants</h2>
+                <p>Discover the best restaurants around you.</p>
+            </div>
+            <a href="pages/restaurants.html" class="view-all">
+                View All →
+            </a>
+        </div>
+        <div class="restaurant-container">
+            <div class="restaurant-card">
+                <div class="restaurant-icon">🍽️</div>
+                <div>
+                    <h3>Spice Garden</h3>
+                    <p>Indian • Biryani • North Indian</p>
+                    <span>⭐ 4.8 | 30-40 min</span>
+                </div>
+            </div>
+            <div class="restaurant-card">
+                <div class="restaurant-icon">🍕</div>
+                <div>
+                    <h3>Pizza Palace</h3>
+                    <p>Italian • Pizza • Fast Food</p>
+                    <span>⭐ 4.6 | 25-35 min</span>
+                </div>
+            </div>
+            <div class="restaurant-card">
+                <div class="restaurant-icon">🍔</div>
+                <div>
+                    <h3>Burger House</h3>
+                    <p>Burgers • Sandwiches</p>
+                    <span>⭐ 4.5 | 20-30 min</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="index.html" class="logo">
+                    Foodie<span>Hub.</span>
+                </a>
+                <p>
+                    Making every meal special.
+                    Discover, order and enjoy delicious food
+                    from your favourite restaurants.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="pages/restaurants.html">Restaurants</a>
+                <a href="pages/menu.html">Menu</a>
+                <a href="pages/orders.html">My Orders</a>
+            </div>
+            <div class="footer-links">
+                <h3>Customer Support</h3>
+                <a href="pages/profile.html">My Profile</a>
+                <a href="pages/cart.html">My Cart</a>
+                <a href="pages/wishlist.html">Wishlist</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                © 2026 FoodieHub. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
